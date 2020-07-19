@@ -8,7 +8,7 @@ Take Down GFW技术文档
 
 
 Copyright
-Copyright © 2020 G-Talent
+Copyright © 2020 G-Talent ggg
 
 Disclaimer
 All rights reserved. No part of this material may be reproduced in any form without the written permission of the copyright holder. Due to continued progress in methodology, design, the contents of the documents are subject to revision without notice. G-Talent assumes no legal responsibility for any error or damage resulting from the use of this document.    
